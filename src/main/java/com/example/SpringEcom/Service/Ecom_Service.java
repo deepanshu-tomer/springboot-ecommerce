@@ -4,6 +4,7 @@ import com.example.SpringEcom.Model.Product;
 import com.example.SpringEcom.ProductRepo.Product_Repo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Sort;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -13,7 +14,6 @@ import java.util.Optional;
 public class Ecom_Service {
     @Autowired
     Product_Repo repo;
-
 
     public void addProduct(Product product) {
         repo.save(product);
